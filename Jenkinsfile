@@ -17,7 +17,7 @@ pipeline {
 
         stage('3. Build & Tag Docker Image') {
             steps {
-                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t localhost:5000/python-app:1 .'
+                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t localhost:5000/python-app:aliya1 .'
             }
         }
 
